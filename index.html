@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <!-- Connect HTML file with CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header class="header">
+        <img src="Mine.jpeg" alt="My Profile Picture">
+
+        <div>
+            <h2>Welcome to My Personal Website</h2>
+            <h4>Hello! Get to know more about me, my journey and interests.</h4>
+        </div>
+    </header>
+
+    <!-- BACKGROUND MUSIC -->
+<div class="music-player">
+    <h1>[Play Me]🎵</h1>
+
+    <audio id="backgroundMusic" autoplay loop>
+        <source src="Music.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <button onclick="document.getElementById('backgroundMusic').play()">
+        Click Me to Play Music
+    </button>
+</div>
+
+    <!-- MAIN GRID LAYOUT -->
+    <div class="container">
+
+        <!-- LEFT MENU -->
+        <nav class="left-menu">
+            <h1>My Pages</h1>
+
+            <h4>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#career">Career</a>
+            <a href="#interests">My Interests</a>
+        </h4>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main class="content">
+
+            <!-- ABOUT ME -->
+            <section id="about">
+                <h1>About Me<span style='font-size:50px;'>&#128522;</span></h1>
+                <h4>
+                    Hello! My name is Nur Adila. Call me Adila.
+                    I am a passionate and dedicated individual
+                    who is always eager to learn and grow.
+                    I am a university student who enjoys learning
+                    new things and exploring new opportunities.
+                </h4>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education">
+                <h1>Education<span style='font-size:50px;'>&#128187;</span></h1>
+                <h4>
+                    I am currently pursuing my degree.
+                    Education is an important part of my personal
+                    and professional development.
+                </h4>
+            </section>
+
+            <!-- CAREER -->
+            <section id="career">
+                <h1>My Career Journey<span style='font-size:50px;'>&#128120;</span></h1>
+                <h4>
+                    I have experience working in different
+                    environments. These experiences have helped
+                    me improve my communication and teamwork skills.
+                </h4>
+            </section>
+
+            <!-- MY INTERESTS -->
+            <section id="interests">
+                <h1>My Interests<span style='font-size:50px;'>&#127804;</span></h1>
+
+                <img class="interest-image"
+                     src="Mine2.JPG"
+                     alt="My Personal Interest">
+
+                <h4>
+                    I enjoy learning new skills, technology,
+                    business and creative activities.
+                </h4>
+            </section>
+
+        </main>
+
+        <!-- RIGHT MENU -->
+        <aside class="right-menu">
+            <h1>Quick Links</h1>
+
+            <h4>
+            <a href="https://www.utm.my/" target="_blank">
+                My Education
+            </a>
+
+            <a href="https://www.linkedin.com/in/adila-razip-05b112155"
+               target="_blank">
+                Experience
+        
+            </a>
+            </h4>
+            <h1>Contact</h1>
+            <a>Email: adilamatrazip@gmail.com</a>
+        </aside>
+
+    </div>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <p>&copy; 2026 Nur Adila. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
